@@ -1,0 +1,20 @@
+{
+  "name": "langcodes",
+  "package": "langcodes",
+  "version": "1.0.0",
+  "title": "مكتبة langcodes — مكتبة langcodes للغة APL للغة APL",
+  "description": "مكتبة langcodes للغة APL. كلمات عربية للغة APL تلف حزمة langcodes.",
+  "entry": "langcodes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langcodes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langcodes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langcodes"
+}
