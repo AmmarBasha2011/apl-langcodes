@@ -3,7 +3,7 @@
  "package": "langcodes",
  "version": "1.0.0",
  "title": "مكتبة langcodes للغة APL",
- "description": "مكتبة langcodes للغة APL. كلمات عربية للغة APL تلف حزمة langcodes.",
+ "description": "وسم اللغات البشرية بمعرّفات IETF بأسماء عربية: بيانات CLDR ومسافات اللغات.",
  "entry": "langcodes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
